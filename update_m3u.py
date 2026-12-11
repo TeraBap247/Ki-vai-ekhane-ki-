@@ -160,7 +160,7 @@ if __name__ == "__main__":
         "Cartoon Network",
         "Pogo",
         "Discovery Kids",
-        "Cartoon Network HD",
+        "Cartoon Network HD +",
         "ICC Women's Cricket World Cup 2025",
         "TLC HD",
         "EPL channel 1",
