@@ -363,9 +363,7 @@ https://prod-linear-media.toffeelive.com/cdn/live/tlc_hd/playlist.m3u8?edge-cach
 http://172.21.22.23:8080/live/24212366/66236233/117.ts
 
 #EXTINF:-1 group-title="Kids" tvg-chno="" tvg-id="" tvg-logo="https://images.toffeelive.com/images/program/26942/logo/240x240/mobile_logo_443429001678950505.png",Cartoon Network HD +
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; Redmi S2 Build/PKQ1.181203.001) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.7049.79 Mobile Safari/537.36
-#EXTHTTP:{"cookie":"Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9ibGRjbXByb2QtY2RuLnRvZmZlZWxpdmUuY29t:Expires=1787408992:KeyName=prod_linear:Signature=f-AfJVW9ddW14CZE6qcym784dFbdi1rY52RmgiKZkNmOWNpgnGfUjq7O2X6vMHkolM0hDUDviXI1ObISKMd2Dw"}
-https://bldcmprod-cdn.toffeelive.com/cdn/live/cartoon_network_hd/playlist.m3u8
+https://prod-linear-media.toffeelive.com/cdn/live/cartoon_network_hd/playlist.m3u8?edge-cache-token=Expires=1796988632~Starts=1796985032~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMmYyNmEyZmYtODRkYS00NzRiLWJiN2EtMjFlY2VhZTIyNDBmIn0~Signature=msmUGlGome6g5EBsOTL-XWhsOPRRJDiYfmIfPQhVTXth1OO3IWhZ-4Tuds4eduFCmWvobacci5SYBts_saTnDQ
 
 #EXTINF:-1 tvg-id="119" tvg-name="NICK TV HD+" tvg-logo="https://otapp.store/uploads/tv_image/sm/nick-hindi.png" group-title="Kids",NICK TV HD+
 http://172.21.22.23:8080/live/24212366/66236233/119.ts
