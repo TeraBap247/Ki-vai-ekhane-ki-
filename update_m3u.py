@@ -65,7 +65,7 @@ def get_name_from_extinf(extinf_line):
 
 # =============== STEP 1: Selected channels refresh from Toffee source ===============
 def update_channels(channel_names):
-    source_url = "https://raw.githubusercontent.com/BINOD-XD/Toffee-Auto-Update-Playlist/refs/heads/main/toffee_OTT_Navigator.m3u"
+    source_url = "https://raw.githubusercontent.com/sm-monirulislam/Toffee-Auto-Update/refs/heads/main/toffee_playlist.m3u"
 
     r = requests.get(source_url, timeout=HTTP_TIMEOUT)
     r.raise_for_status()
